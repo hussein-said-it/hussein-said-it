@@ -1,8 +1,8 @@
 # Hussein Said
 
-**IT Specialist · Systems Administration & Support** · Beirut, Lebanon · Open to remote roles
+**IT Specialist · Systems Administration & Support** · Beirut, Lebanon · US business hours · Open to remote roles
 
-IT Specialist with 5 years of experience in systems administration and end-user support, including remote roles for US and German companies. I manage Microsoft 365, Google Workspace, DNS and web hosting, support staff day to day, and build automations and API integrations that take manual work off the team.
+IT Specialist with 5 years of experience in systems administration and end-user support, including remote roles for US and German companies. I support 60+ staff across three companies, manage Microsoft 365, Google Workspace, DNS and web hosting, and build automations and API integrations that take manual work off the team.
 
 [Portfolio](https://hussein-said-it.github.io) · [LinkedIn](https://www.linkedin.com/in/hussein-said-lb) · [Email](mailto:HusseinS4id@gmail.com)
 
