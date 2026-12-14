@@ -1,22 +1,35 @@
-# Hi, I'm Hussein Said 👋
+# Hussein Said
 
-**DevOps & Systems Engineer** based in Beirut, Lebanon. I build and run cloud infrastructure, CI/CD pipelines and the systems teams depend on every day.
+**IT Specialist · Systems Administration & Support** · Beirut, Lebanon · Open to remote roles
 
-### What I work with
+IT Specialist with 5 years of experience in systems administration and end-user support, including remote roles for US and German companies. I manage Microsoft 365, Google Workspace, DNS and web hosting, support staff day to day, and build automations and API integrations that take manual work off the team.
 
-- ☁️ **Cloud & DevOps:** Docker, CI/CD with GitHub Actions, Linux servers, Render and Vercel deployments, monitoring and backups
-- 🖥️ **Systems:** Microsoft 365, Google Workspace, Entra ID and MFA, DNS, networking and endpoint management
-- 🔌 **Integrations & automation:** REST APIs, webhooks, Salesforce and Microsoft Graph integrations, Power Automate
-- 💻 **Development:** TypeScript, Node.js, Next.js, PostgreSQL
+[Portfolio](https://hussein-said-it.github.io) · [LinkedIn](https://www.linkedin.com/in/hussein-said-lb) · [Email](mailto:HusseinS4id@gmail.com)
 
-### Projects
+## What I do
 
-- **[Brixen AI](https://brixen.ai):** sales CRM with a power dialer, two-way business texting, lead routing and billing
-- **Bulk SMS backend:** queued, rate-limited messaging service on Telnyx with delivery status sync
-- **Insurance quoting platform:** intake, validation and versioned quote jobs from Microsoft Forms
-- **AEO content platform:** AI drafting, fact-checking and approval pipeline for public sites
-- **CCTV:** self-hosted Frigate NVR with object detection
+- **IT support:** Windows, hardware and software troubleshooting, remote support, user onboarding and offboarding, documentation
+- **Microsoft 365 & identity:** Exchange Online mailboxes, SharePoint, OneDrive, Microsoft Forms, Entra ID users, licensing, MFA
+- **Google Workspace:** user and domain administration, Google Business Profile, Search Console
+- **Infrastructure:** domains and DNS, cPanel hosting, backup and recovery, Docker, Tailscale, ZeroTier, office networks
+- **Automation & integration:** REST APIs and webhooks (Telnyx, Twilio, Stripe), AI agents, Slack, A2P 10DLC registration
+- **Web:** WordPress, Webflow, technical SEO
 
-### Links
+## Projects
 
-[LinkedIn](https://www.linkedin.com/in/hussein-said-it) · [Portfolio](https://claude.ai/artifact/6qFxYFhBGWymDT758MkipA) · [Brixen AI](https://brixen.ai)
+- **[Brixen AI](https://brixen.ai):** multi-tenant SaaS CRM for mortgage teams with business texting, a power dialer and Stripe subscription billing. Sole developer.
+- **Bulk SMS platform:** messaging backend on the Telnyx API with A2P 10DLC carrier registration. Also works with Twilio and Bandwidth.
+- **AI lead follow-up workflow:** AI drafts SMS and email replies to insurance leads. A person approves every message before it is sent.
+- **Slack task agent:** cloud agent that finds tasks assigned in Slack, reads the attached files and sends a short briefing.
+- **Insurance quoting tool:** internal intake and quote preparation for commercial insurance, with client forms in Microsoft Forms.
+- **SEO and AI-search (AEO) automation:** scheduled AI agents that audit company sites and draft fixes for review.
+- **AI CCTV monitoring:** self-hosted Frigate object detection on Docker with automated alerts and secure remote access.
+- **Company websites:** WordPress and Webflow sites for mortgage and insurance brands, including online client application forms.
+
+## Experience
+
+- **IT Specialist, Texans Capital** (USA, remote) · 2023 – Present
+- **IT Administrator, Elinext** (Germany, remote) · 2021 – 2023
+- **IT Technician, BIT** (Lebanon) · 2021 – 2023
+
+**Education:** Bachelor's Degree in Computer Engineering, Beirut Arab University (2023)
